@@ -1,6 +1,6 @@
 \documentclass[11pt]{article}
 
-\usepackage[margin=0.85in]{geometry}
+\usepackage[margin=0.72in]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern,microtype,amsmath,amssymb,xcolor}
 \usepackage{tikz}
@@ -90,6 +90,6 @@ Three algebraic and probabilistic engines drive the main theorems:
 
 \vspace{2pt}
 \textbf{Scope and Verification Boundary.}
-The algebraic core of Theorem~1.2---that $\Pi_i \le \cA_i$ over~$\Q$ at every position $0 \le i \le \ell$ for all essentially distinct shifts $a_j \in \Z[n]$ of length $1 \le \ell \le 5$---is formally verified in Lean using only the standard axioms; integer-valued shifts $a_j \in \Q[n]$ with $a_j(\Z) \subseteq \Z$ follow by the rescaling $m \mapsto m / \lambda$ for a common denominator~$\lambda$, which is not mechanized. The ergodic notions $\cW_i, \cT_i, \HK_i$ are not part of the Lean statement; Theorem~1.2(b) combines the verified algebraic equality $\cA_i = \Pi_i$ with Kuca~(2023, Theorem~1.18) and Gupta~(2026, Theorem~1.2). All other results, including Theorems~1.1 and~1.3 in full generality, are proved analytically. The covering and avoidance conditions of the explicit $N = 128$ witness over $\F_5[x]$ (Proposition~5.3) are established by a direct finite enumeration, fully specified in the proof of Proposition~5.3, over the $1140$ three-element subsets of the $20$-element set $S'$ and all sums of at most three frequencies that use an element of~$S'$; no script is archived.
+The algebraic core of Theorem~1.2---that $\Pi_i \le \cA_i$ over~$\Q$ at every position $0 \le i \le \ell$ for all essentially distinct shifts $a_j \in \Z[n]$ of length $1 \le \ell \le 5$---is formally verified in Lean using only the standard axioms; integer-valued shifts $a_j \in \Q[n]$ with $a_j(\Z) \subseteq \Z$ follow by the rescaling $m \mapsto m / \lambda$ for a common denominator~$\lambda$, which is not mechanized. The ergodic notions $\cW_i, \cT_i, \HK_i$ are not part of the Lean statement; Theorem~1.2(b) combines the verified algebraic equality $\cA_i = \Pi_i$ with Kuca~(2023, Theorem~1.18) and Gupta~(2026, Theorem~1.2). All other results, including Theorems~1.1 and~1.3 in full generality, are proved analytically. The covering and avoidance conditions of the explicit $N = 128$ witness over $\F_5[x]$ (Proposition~5.3) are established by a direct finite enumeration, fully specified in the proof of Proposition~5.3, over the $1140$ three-element subsets of the $20$-element set $S'$ and all sums of at most three frequencies that use an element of~$S'$; no script is archived. Palomar Registry: \href{https://palomar-registry.org/entry?id=PALOMAR-2026-12-22-000209&version=1}{\texttt{PALOMAR-2026-12-22-000209}}.
 
 \end{document}
